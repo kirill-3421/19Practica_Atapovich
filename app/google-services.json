@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "87319814882",
+    "project_id": "pz19-1-atapovich",
+    "storage_bucket": "pz19-1-atapovich.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87319814882:android:07f2189f826595ed9bf4bb",
+        "android_client_info": {
+          "package_name": "com.example.pz19_1_atapovich"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwtjAvJH5h_-AaF06nypuiroXp0_A1KlM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
